@@ -123,10 +123,10 @@ The trained **yield prediction model (`yield_pred_model.pkl`)** is hosted extern
 ---
 
 ## 👥 Contributors
+- **Jasleen** – ML model development, experimentation, optimization, and frontend support
 - **Girish Nalkar** –  Machine learning model training, data preprocessing, and frontend components
 - **Abhiram Nair** – Backend architecture, API development, authentication, ML model integration, and frontend workflows  
 - **Divyanshi** – Backend development, database handling, API testing, and frontend feature implementation  
-- **Jasleen** – ML model development, experimentation, optimization, and frontend support
 
 ---
 
